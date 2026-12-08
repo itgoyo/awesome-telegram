@@ -62,6 +62,7 @@
 | :---        |    :----:   |          :--- |
 | wallet       |   [@wallet](https://t.me/wallet)  | Telegram官方钱包，支持比特币、USDT和TON的应用内支付|
 | okpay      | [@OkayPayBot](https://t.me/OkayPayBot?start=creditCardInvite--6294881820)       |可用于店租（Amazon、Shopify、Shope等）、广告（Facebook、Google等）、云服务、游戏、开发者应用、海淘购物等全场景支付。|
+| IMBA Wallet | [@imbawallet_bot](https://t.me/imbawallet_bot) | 多链加密钱包（USDT TRC-20/TON、TON、BTC），支持即时虚拟 Visa/Mastercard 卡（Apple Pay/Google Pay）、150+ 国家旅行 eSIM、~20,000 数字礼品卡及 B2B API/MCP，官网 https://imbawallet.com/ |
 
 ### 常用机器人
 
