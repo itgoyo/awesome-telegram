@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
-"""Regenerate README.md (English) and README.zh-CN.md (Simplified Chinese)
-from data/entries.json.
+"""Regenerate the bilingual READMEs from data/entries.json.
+
+README.md (Simplified Chinese) is the default entry point shown on GitHub;
+English readers can switch via README.en.md.
 
 Usage:
     python3 scripts/generate.py
@@ -17,6 +19,9 @@ DATA = ROOT / "data" / "entries.json"
 UPDATED = "2026-12-18"
 PREVIEW = 20   # rows shown before the "Show N more" fold
 TOP_N = 24     # rows in the "Most popular" table
+
+# Default README.md is Chinese; English lives in README.en.md.
+OUTPUT = {"zh": "README.md", "en": "README.en.md"}
 
 # ---------------------------------------------------------------------------
 # Taxonomy: (id, English label, 中文标签)
@@ -398,8 +403,9 @@ UNIT_COL = {"channel": "col_subscribers", "group": "col_members", "bot": "col_mo
 # Rendering
 # ---------------------------------------------------------------------------
 def lang_link(lang):
-    return "**English** · [简体中文](README.zh-CN.md)" if lang == "en" \
-        else "[English](README.md) · **简体中文**"
+    other = "en" if lang == "zh" else "zh"
+    return (f"**[{TH[lang]['lang_name']}]({OUTPUT[lang]})** · "
+            f"[{TH[other]['lang_name']}]({OUTPUT[other]})")
 
 
 def render_search(lang, t):
@@ -587,12 +593,11 @@ def main():
     counts.update(Counter(e["cat"] for e in visible))
     counts.update({cid: 0 for rows in CATS.values() for cid, _, _ in rows})
 
-    en = build("en", entries, visible, counts)
-    zh = build("zh", entries, visible, counts)
-    (ROOT / "README.md").write_text(en, encoding="utf-8")
-    (ROOT / "README.zh-CN.md").write_text(zh, encoding="utf-8")
-    print(f"README.md: {len(en.splitlines())} lines, {len(en)} chars")
-    print(f"README.zh-CN.md: {len(zh.splitlines())} lines, {len(zh)} chars")
+    for lang in ("zh", "en"):
+        text = build(lang, entries, visible, counts)
+        out = ROOT / OUTPUT[lang]
+        out.write_text(text, encoding="utf-8")
+        print(f"{out.name}: {len(text.splitlines())} lines, {len(text)} chars")
     print("entries:", dict(Counter(e["kind"] for e in visible)))
 
 

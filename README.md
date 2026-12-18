@@ -2,150 +2,150 @@
 
 # Awesome Telegram [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated list of 1505 public Telegram channels, groups and bots — organized by category, with subscriber, member and monthly-user counts for every entry.
+精选 1505 个公开的 Telegram 频道、群组与机器人，按类别整理，并标注每个条目的订阅人数、群组成员数或机器人月活人数。
 
-**English** · [简体中文](README.zh-CN.md)
+**[简体中文](README.md)** · [English](README.en.md)
 
-[![Entries](https://img.shields.io/badge/entries-1505-2AABEE?logo=telegram&logoColor=white)](#contents)
-[![Updated](https://img.shields.io/badge/updated-2026-12-18-brightgreen)](#how-it-works)
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Entries](https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-1505-2AABEE?logo=telegram&logoColor=white)](#contents)
+[![Updated](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0%E4%BA%8E-2026-12-18-brightgreen)](#how-it-works)
+[![License](https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF-MIT-blue.svg)](LICENSE)
 
 </div>
 
-> Every name opens its Telegram page directly. Counts come from public `t.me` preview pages on 2026-12-18 and change over time: numbers up to 1,000 are shown exactly, larger ones are abbreviated (1.5k, 12.3k, 2.4M), and `—` means Telegram does not publish a count for that entry.
+> 点击名称即可直达对应的 Telegram 页面。人数来自 2026-12-18 抓取的 `t.me` 公开预览页，会随时间变化：不超过 1000 显示具体数字，超过 1000 使用缩写（1.5k、12.3k、2.4M），`—` 表示 Telegram 未公开该条目的人数。
 
-**676** channels · **439** groups · **390** bots · updated 2026-12-18
+**676** 个频道 · **439** 个群组 · **390** 个机器人 · 数据更新于 2026-12-18
 
 <a id="contents"></a>
 
-## Contents
+## 目录
 
-- [🔍 Search bots & search groups](#search-bots)
-- [🔥 Most popular](#popular)
-- [Channels](#channel) (676)
-  - [Telegram Official](#ch-official) (52)
-  - [Clients & Themes](#ch-clients) (31)
-  - [News & Media](#ch-news) (49)
-  - [Tech & AI](#ch-tech) (58)
-  - [Development](#ch-dev) (32)
-  - [Software & Resources](#ch-resources) (45)
-  - [Movies & Music](#ch-video) (36)
-  - [Books & Learning](#ch-books) (47)
-  - [VPN & Proxy](#ch-vpn) (64)
-  - [Crypto & Finance](#ch-crypto) (21)
-  - [Wallpapers & Art](#ch-wallpaper) (22)
-  - [Fun & Entertainment](#ch-fun) (55)
-  - [Deals & Freebies](#ch-deals) (29)
-  - [Directories](#ch-dir) (8)
-  - [Jobs & Remote Work](#ch-jobs) (6)
-  - [Life & Blogs](#ch-life) (109)
-  - [Others](#ch-other) (12)
-- [Groups](#group) (439)
-  - [VPN & Proxy](#gr-vpn) (79)
-  - [Software & Gadgets](#gr-software) (71)
-  - [Dev & Tech](#gr-dev) (43)
-  - [Hosting & VPS](#gr-vps) (22)
-  - [Media & Streaming](#gr-media) (18)
-  - [Books & Reading](#gr-books) (13)
-  - [Crypto & Finance](#gr-crypto) (27)
-  - [Telegram & Clients](#gr-telegram) (44)
-  - [Communities & Chat](#gr-community) (60)
-  - [Local & Regional](#gr-region) (16)
-  - [Games & Anime](#gr-games) (7)
-  - [Learning & Languages](#gr-learning) (5)
-  - [Life & Hobbies](#gr-life) (17)
-  - [Deals & Freebies](#gr-deals) (7)
-  - [Jobs & Remote Work](#gr-jobs) (4)
-  - [Others](#gr-other) (6)
-- [Bots](#bot) (390)
-  - [Search](#bot-search) (23)
-  - [Group Admin](#bot-admin) (67)
-  - [Channel Tools](#bot-channel) (27)
-  - [Giveaways](#bot-giveaway) (15)
-  - [Media Download](#bot-download) (35)
-  - [Media & Books](#bot-media) (4)
-  - [AI Assistants](#bot-ai) (12)
-  - [Translation](#bot-translate) (14)
-  - [Utilities](#bot-tools) (47)
-  - [Files & Storage](#bot-storage) (18)
-  - [RSS & Feeds](#bot-rss) (15)
-  - [Crypto & Wallets](#bot-crypto) (32)
-  - [Games & Fun](#bot-fun) (59)
-  - [Official Bots](#bot-official) (17)
-  - [Others](#bot-other) (5)
-- [Newbie guide (Chinese)](docs/guide.zh-CN.md)
-- [How this list works](#how-it-works)
-- [Contributing](#contributing)
-- [License](#license)
+- [🔍 综合搜索机器人与搜索群](#search-bots)
+- [🔥 热门推荐](#popular)
+- [频道](#channel) (676)
+  - [Telegram 官方](#ch-official) (52)
+  - [客户端与主题](#ch-clients) (31)
+  - [新闻资讯](#ch-news) (49)
+  - [科技与 AI](#ch-tech) (58)
+  - [编程与开发](#ch-dev) (32)
+  - [软件与资源](#ch-resources) (45)
+  - [影视与音乐](#ch-video) (36)
+  - [读书与学习](#ch-books) (47)
+  - [网络与代理](#ch-vpn) (64)
+  - [加密与金融](#ch-crypto) (21)
+  - [壁纸与美图](#ch-wallpaper) (22)
+  - [搞笑与娱乐](#ch-fun) (55)
+  - [羊毛与优惠](#ch-deals) (29)
+  - [导航与目录](#ch-dir) (8)
+  - [求职与远程](#ch-jobs) (6)
+  - [生活与随笔](#ch-life) (109)
+  - [其他](#ch-other) (12)
+- [群组](#group) (439)
+  - [翻墙与代理](#gr-vpn) (79)
+  - [软件与搞机](#gr-software) (71)
+  - [编程与技术](#gr-dev) (43)
+  - [主机与服务器](#gr-vps) (22)
+  - [影视与流媒体](#gr-media) (18)
+  - [读书与阅读](#gr-books) (13)
+  - [加密与金融](#gr-crypto) (27)
+  - [Telegram 与客户端](#gr-telegram) (44)
+  - [社区与闲聊](#gr-community) (60)
+  - [地区群](#gr-region) (16)
+  - [游戏与二次元](#gr-games) (7)
+  - [学习与语言](#gr-learning) (5)
+  - [生活与兴趣](#gr-life) (17)
+  - [羊毛与优惠](#gr-deals) (7)
+  - [求职与远程](#gr-jobs) (4)
+  - [其他](#gr-other) (6)
+- [机器人](#bot) (390)
+  - [综合搜索](#bot-search) (23)
+  - [群组管理](#bot-admin) (67)
+  - [频道运营](#bot-channel) (27)
+  - [抽奖与活动](#bot-giveaway) (15)
+  - [下载与解析](#bot-download) (35)
+  - [影音与阅读](#bot-media) (4)
+  - [AI 助手](#bot-ai) (12)
+  - [翻译与语言](#bot-translate) (14)
+  - [工具与查询](#bot-tools) (47)
+  - [文件与存储](#bot-storage) (18)
+  - [RSS 订阅](#bot-rss) (15)
+  - [加密与钱包](#bot-crypto) (32)
+  - [娱乐与游戏](#bot-fun) (59)
+  - [官方机器人](#bot-official) (17)
+  - [其他](#bot-other) (5)
+- [新手教程](docs/guide.zh-CN.md)
+- [这份列表如何维护](#how-it-works)
+- [参与贡献](#contributing)
+- [许可协议](#license)
 
 <a id="search-bots"></a>
 
-## 🔍 Search bots & search groups
+## 🔍 综合搜索机器人与搜索群
 
-Hand-picked Telegram search bots and search groups. Links, descriptions and promo offers are provided by the maintainer. **Size** shows monthly users for bots and members for groups; `—` means no count is published (closed accounts and external websites).
+精选的 Telegram 搜索机器人与搜索群，链接、说明文案与广告优惠均按原始表格整理。**人数** 列对机器人显示月活、对群组显示成员数；`—` 表示没有公开人数（已注销账号或站外网站）。
 
-| Name | Monthly users / Members | Description |
+| 名称 | 月活 / 成员 | 功能描述 |
 | --- | ---: | --- |
-| [SOSO Bot](https://t.me/soso?start=a_7202424896) | 2.5M | Switch to a Chinese username, then search groups, channels and videos. Add the suffix “SOSO” to earn 0.5 USDT. Advertise: [ad promo](https://t.me/SosoCnBot?start=usecode_ad888) |
-| [JISO Bot](https://t.me/jiso?start=a_7202424896) | 1M | Search groups, channels, movies, music, news and more |
-| [Shenma Search](https://t.me/smss?start=spread_629488182) | 2.8M | Send a keyword to find related groups and channels; sign in 7 days in a row to get 3 USDT |
-| [Kuai](https://t.me/kuai?start=a_3B44YPB) | 6.4M | Find interesting groups, channels, videos, music, movies and news: [ad promo](https://t.me/kuai?start=ad_3B44YPB) |
-| [Super Index (CJSY)](https://t.me/CJSY?start=7202424896) | 732.1k | Send a keyword to find related groups and channels |
-| [Chinese Index (TeleTop123)](https://t.me/TeleTop123Bot?start=7202424896) | 343k | Find interesting groups, channels, videos, music, movies and news |
-| [AntSeek](https://t.me/antSeekBot?start=ref_NzIwMjQyNDg5Ng) | 2.8M | Find interesting groups, channels, videos, music, movies and news |
-| [Weiso](https://t.me/weiso?start=a_7202424896) | 868.6k | Find interesting groups, channels, videos, music, movies and news |
-| [JSJS (Jisu)](https://t.me/jsjs?start=ref294CA1F6) | 2.6M | Find interesting groups, channels, videos, music, movies and news |
-| [RoboSearch](https://t.me/Robosearchbot?start=7202424896) | 19.9k | Find interesting groups, channels, videos, music, movies and news |
-| [Jimu Search](https://t.me/jimux?start=ref_7202424896) | 14.2k | Find interesting groups, channels, videos, music, movies and news |
-| [Search group @sousou20w](https://t.me/sousou20w) | 9k | Search for anything you want inside the group (human verification required to join, to keep spam bots out) |
-| [Search group @jiso5173](https://t.me/jiso5173) | 6.1k | Search for anything you want inside the group (human verification required to join, to keep spam bots out) |
-| [Search group @seseccavsese](https://t.me/seseccavsese) | 2.7k | Search for anything you want inside the group (human verification required to join, to keep spam bots out) |
-| ~~JiSou (discontinued)~~ ~~[@jisou](https://t.me/jisou2?start=a_7202424896)~~ | — | Account closed |
-| [Account Planet](https://accboy9tgge.acceboy.com/) | — | Overseas accounts: Apple ID, Google, Telegram, X (Twitter), TikTok, Instagram, Facebook and Discord accounts; coupon: tgg666 |
-| [🚀 Airport Nav](https://www.vpndaohang.com) | — | 2026 low-cost high-speed proxy providers, VPN directory and airport navigation |
+| [SOSO 机器人](https://t.me/soso?start=a_7202424896) | 2.5M | 先改成中文用户名再搜索群组/频道/视频，带 “SOSO” 后缀可赚取 0.5 USDT，投放广告：[广告优惠](https://t.me/SosoCnBot?start=usecode_ad888) |
+| [JISO 机器人](https://t.me/jiso?start=a_7202424896) | 1M | 搜索群、频道、影视、音乐、新闻等内容 |
+| [神马搜索](https://t.me/smss?start=spread_629488182) | 2.8M | 发送词语即可搜索关联群组与频道资源，连续签到一周送 3 USDT |
+| [快搜](https://t.me/kuai?start=a_3B44YPB) | 6.4M | 帮你发现有趣群组、频道、视频、音乐、电影、新闻：[广告优惠](https://t.me/kuai?start=ad_3B44YPB) |
+| [超级索引](https://t.me/CJSY?start=7202424896) | 732.1k | 发送词语即可搜索关联群组与频道资源 |
+| [中文索引](https://t.me/TeleTop123Bot?start=7202424896) | 343k | 帮你发现有趣群组、频道、视频、音乐、电影、新闻 |
+| [蚂蚁搜索](https://t.me/antSeekBot?start=ref_NzIwMjQyNDg5Ng) | 2.8M | 帮你发现有趣群组、频道、视频、音乐、电影、新闻 |
+| [微搜](https://t.me/weiso?start=a_7202424896) | 868.6k | 帮你发现有趣群组、频道、视频、音乐、电影、新闻 |
+| [极速搜索](https://t.me/jsjs?start=ref294CA1F6) | 2.6M | 帮你发现有趣群组、频道、视频、音乐、电影、新闻 |
+| [萝卜搜索](https://t.me/Robosearchbot?start=7202424896) | 19.9k | 帮你发现有趣群组、频道、视频、音乐、电影、新闻 |
+| [积木搜索](https://t.me/jimux?start=ref_7202424896) | 14.2k | 帮你发现有趣群组、频道、视频、音乐、电影、新闻 |
+| [搜索群 @sousou20w](https://t.me/sousou20w) | 9k | 可以在里面搜索你想要的一切（加群要过人机校验，防止刷子） |
+| [搜索群 @jiso5173](https://t.me/jiso5173) | 6.1k | 可以在里面搜索你想要的一切（加群要过人机校验，防止刷子） |
+| [电报搜索群](https://t.me/seseccavsese) | 2.7k | 可以在里面搜索你想要的一切（加群要过人机校验，防止刷子） |
+| ~~极搜JiSou~~ ~~[@jisou](https://t.me/jisou2?start=a_7202424896)~~ | — | 已注销 |
+| [账号星球](https://accboy9tgge.acceboy.com/) | — | 海外账号：境外 Apple ID、Google 账号、Telegram、X（推特）、TikTok、Instagram、Facebook、Discord 等社交与通讯账号，优惠券：tgg666 |
+| [🚀机场导航](https://www.vpndaohang.com) | — | 2026年最新低价高速机场推荐、机场大全、VPN导航、机场导航 |
 
 <a id="popular"></a>
 
-## 🔥 Most popular
+## 🔥 热门推荐
 
-| Name | Category | Size | About |
+| 名称 | 分类 | 人数 | 简介 |
 | --- | --- | ---: | --- |
-| [Spam Info Bot](https://t.me/SpamBot) | bot · Official Bots | 35.4M | 官方处理 spam 事务的机器人 |
-| [Telegram Tips](https://t.me/TelegramTips) | channel · Telegram Official | 10.4M | Telegram stands for freedom and privacy and has many easy to use features. |
-| [Pavel Durov](https://t.me/durov) | channel · Telegram Official | 9.7M | Founder/CEO/Owner of Telegram. Founder of TON/Gram. Half-part troll. |
-| [Telegram News](https://t.me/telegram) | channel · Telegram Official | 8.9M | The official Telegram on Telegram. Much recursion. Very Telegram. Wow. |
-| [BotFather](https://t.me/BotFather) | bot · Official Bots | 7.7M | 是所有机器人的 god 了，Telegram 官方管理；可以用它创建机器人和管理机器人，你… |
-| [Notcoin Community](https://t.me/notcoin) | channel · Crypto & Finance | 7.3M | notcoin.org |
-| [Premium Bot](https://t.me/premiumbot) | bot · Official Bots | 6.5M | This bot lets you subscribe to Telegram Premium or buy subscription gifts fo… |
-| [Telegram Premium](https://t.me/premium) | channel · Telegram Official | 6.2M | Telegram Premium – a subscription that unlocks dozens of exclusive features. |
-| [Yandex Image Search](https://t.me/pic) | bot · Search | 4.6M |  |
-| [Foursquare](https://t.me/foursquare) | bot · Search | 3.8M | This bot can help you find restaurants and other places nearby and send thei… |
-| [Tik Tok Downloader](https://t.me/downloader_tiktok_bot) | bot · Media Download | 3.2M | Admin: @NikitaBrown Send a link and get the video without watermark, fast an… |
-| [Binance Announcements](https://t.me/binance_announcements) | channel · Crypto & Finance | 3M | Binance Official English Group @binanceexchange Binance Official Chinese Gro… |
-| [ChatGPT \| Nano Banana \| Seedance](https://t.me/gpt4telegrambot) | bot · AI Assistants | 3M | The all-in-one AI bot: ChatGPT, Claude, Gemini, DeepSeek, Midjourney, etc. J… |
-| [SaveOFF \| TikTok Downloader](https://t.me/saveoffbot) | bot · Media Download | 2.7M | Our bot is designed to help you download videos and audio from any social me… |
-| [Group Help](https://t.me/GroupHelpBot) | bot · Group Admin | 2.6M | 根据自己群组的需要设定一系列的自动化内容，如欢迎语、跳转到社媒账号或独立站、… |
-| [Rose](https://t.me/missrose_bot) | bot · Group Admin | 2.2M | Powerful group mod bot. Updates: @RoseNews. Get your own: @RoseClone_bot 7b6… |
-| [Sounds](https://t.me/sounds) | bot · Games & Fun | 2.2M | @clips • @sounds • @texts • @statuses • @notmeme • @notmemes |
-| [VK Music Bot](https://t.me/vkmusic_bot) | bot · Media Download | 2.1M | Find and get any music |
-| [Channel Help](https://t.me/chelpbot) | bot · Channel Tools | 2M | Most complete channel bot: post with buttons and PREMIUM EMOJI, welcome mess… |
-| [Tribute](https://t.me/subscribeappbot) | bot · Channel Tools | 2M | Monetize content through donations and subscriptions. News: @TributeNewsEN T… |
-| [Quiz Bot](https://t.me/QuizBot) | bot · Official Bots | 1.6M | Create a quiz with several multiple choice questions and test your friends. |
-| [نصائح تيليجرام](https://t.me/telegramtipsAR) | channel · Telegram Official | 1.5M | يرمز تيليجرام إلى الحريّة والخصوصيّة ويحوي العديد من المزايا سهلة الاستخدام. |
-| [Crypto Bot](https://t.me/cryptobot) | bot · Crypto & Wallets | 1.5M | Use @CryptoBot to buy, sell, store, @send and pay with cryptocurrency right… |
-| [Tips de Telegram](https://t.me/telegramtipsES) | channel · Telegram Official | 1.4M | Telegram es sinónimo de libertad y privacidad y tiene muchas funciones fácil… |
+| [Spam Info Bot](https://t.me/SpamBot) | 机器人 · 官方机器人 | 35.4M | 官方处理 spam 事务的机器人 |
+| [Telegram Tips](https://t.me/TelegramTips) | 频道 · Telegram 官方 | 10.4M | Telegram stands for freedom and privacy and has many easy to use features. |
+| [Pavel Durov](https://t.me/durov) | 频道 · Telegram 官方 | 9.7M | Founder/CEO/Owner of Telegram. Founder of TON/Gram. Half-part troll. |
+| [Telegram News](https://t.me/telegram) | 频道 · Telegram 官方 | 8.9M | The official Telegram on Telegram. Much recursion. Very Telegram. Wow. |
+| [BotFather](https://t.me/BotFather) | 机器人 · 官方机器人 | 7.7M | 是所有机器人的 god 了，Telegram 官方管理；可以用它创建机器人和管理机器人，你… |
+| [Notcoin Community](https://t.me/notcoin) | 频道 · 加密与金融 | 7.3M | notcoin.org |
+| [Premium Bot](https://t.me/premiumbot) | 机器人 · 官方机器人 | 6.5M | This bot lets you subscribe to Telegram Premium or buy subscription gifts fo… |
+| [Telegram Premium](https://t.me/premium) | 频道 · Telegram 官方 | 6.2M | Telegram Premium – a subscription that unlocks dozens of exclusive features. |
+| [Yandex Image Search](https://t.me/pic) | 机器人 · 综合搜索 | 4.6M |  |
+| [Foursquare](https://t.me/foursquare) | 机器人 · 综合搜索 | 3.8M | This bot can help you find restaurants and other places nearby and send thei… |
+| [Tik Tok Downloader](https://t.me/downloader_tiktok_bot) | 机器人 · 下载与解析 | 3.2M | Admin: @NikitaBrown Send a link and get the video without watermark, fast an… |
+| [Binance Announcements](https://t.me/binance_announcements) | 频道 · 加密与金融 | 3M | Binance Official English Group @binanceexchange Binance Official Chinese Gro… |
+| [ChatGPT \| Nano Banana \| Seedance](https://t.me/gpt4telegrambot) | 机器人 · AI 助手 | 3M | The all-in-one AI bot: ChatGPT, Claude, Gemini, DeepSeek, Midjourney, etc. J… |
+| [SaveOFF \| TikTok Downloader](https://t.me/saveoffbot) | 机器人 · 下载与解析 | 2.7M | Our bot is designed to help you download videos and audio from any social me… |
+| [Group Help](https://t.me/GroupHelpBot) | 机器人 · 群组管理 | 2.6M | 根据自己群组的需要设定一系列的自动化内容，如欢迎语、跳转到社媒账号或独立站、… |
+| [Rose](https://t.me/missrose_bot) | 机器人 · 群组管理 | 2.2M | Powerful group mod bot. Updates: @RoseNews. Get your own: @RoseClone_bot 7b6… |
+| [Sounds](https://t.me/sounds) | 机器人 · 娱乐与游戏 | 2.2M | @clips • @sounds • @texts • @statuses • @notmeme • @notmemes |
+| [VK Music Bot](https://t.me/vkmusic_bot) | 机器人 · 下载与解析 | 2.1M | Find and get any music |
+| [Channel Help](https://t.me/chelpbot) | 机器人 · 频道运营 | 2M | Most complete channel bot: post with buttons and PREMIUM EMOJI, welcome mess… |
+| [Tribute](https://t.me/subscribeappbot) | 机器人 · 频道运营 | 2M | Monetize content through donations and subscriptions. News: @TributeNewsEN T… |
+| [Quiz Bot](https://t.me/QuizBot) | 机器人 · 官方机器人 | 1.6M | Create a quiz with several multiple choice questions and test your friends. |
+| [نصائح تيليجرام](https://t.me/telegramtipsAR) | 频道 · Telegram 官方 | 1.5M | يرمز تيليجرام إلى الحريّة والخصوصيّة ويحوي العديد من المزايا سهلة الاستخدام. |
+| [Crypto Bot](https://t.me/cryptobot) | 机器人 · 加密与钱包 | 1.5M | Use @CryptoBot to buy, sell, store, @send and pay with cryptocurrency right… |
+| [Tips de Telegram](https://t.me/telegramtipsES) | 频道 · Telegram 官方 | 1.4M | Telegram es sinónimo de libertad y privacidad y tiene muchas funciones fácil… |
 
 <a id="channel"></a>
 
-## Channels
+## 频道
 
-*676 channels, sorted by subscriber count inside each category.*
+*共 676 个频道，每个分类内按订阅人数从高到低排列。*
 
 <a id="ch-official"></a>
 
-### Telegram Official
+### Telegram 官方
 
-| Name | Subscribers | About |
+| 名称 | 订阅人数 | 简介 |
 | --- | ---: | --- |
 | [Telegram Tips](https://t.me/TelegramTips) | 10.4M | Telegram stands for freedom and privacy and has many easy to use features. |
 | [Pavel Durov](https://t.me/durov) | 9.7M | Founder/CEO/Owner of Telegram. Founder of TON/Gram. Half-part troll. |
@@ -169,9 +169,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 | [Telegram Info](https://t.me/tginfo) | 86.4k | Новости о Telegram Чат и ответы на вопросы: @tginfochat Beta Info: @betainfo English mirror: @tg… |
 
 <details>
-<summary>Show 32 more</summary>
+<summary>展开其余 32 个</summary>
 
-| Name | Subscribers | About |
+| 名称 | 订阅人数 | 简介 |
 | --- | ---: | --- |
 | [Telegram Designers](https://t.me/designers) | 82.2k | Feature suggestions for Telegram from designers all over the world. If you want to contribute, m… |
 | [قناة تيليجرام](https://t.me/TelegramArabia) | 76.5k | مرحبًا بك في قناة أخبار تيليجرام الرسمية. هنا سنقوم بنشر آخر التحديثات بالإضافة لنصائح تتعلق بتي… |
@@ -210,9 +210,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 
 <a id="ch-clients"></a>
 
-### Clients & Themes
+### 客户端与主题
 
-| Name | Subscribers | About |
+| 名称 | 订阅人数 | 简介 |
 | --- | ---: | --- |
 | [Nicegram](https://t.me/nicegramapp) | 1.4M | Professional Telegram client for Teams & Business Download Nicegram for iOS & Android, PC: https… |
 | [Plus Messenger official](https://t.me/plusmsgr) | 902.2k | Official Plus Messenger channel Official links: https://plusmessenger.org/links Buy a coffee to… |
@@ -236,9 +236,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 | [Unigram Mirror](https://t.me/unigramappx) | 4.7k | Report crashes and bugs in @unigraminsiders group. |
 
 <details>
-<summary>Show 11 more</summary>
+<summary>展开其余 11 个</summary>
 
-| Name | Subscribers | About |
+| 名称 | 订阅人数 | 简介 |
 | --- | ---: | --- |
 | [KeralaGram \[Official\]®](https://t.me/KeralaGramChannel) | 3.6k | @KeralaGram Official Channel : TeleGram News, Tips, Tricks, Tutorials, etc.. And More Programs o… |
 | [tg生态观察 ٭✡️⚝✹✸✶✷✴️✧⊛🔯❂⍣≛✨🇻🇳](https://t.me/tgsucks) | 2.1k | 才不要管你们什么币圈/翻墙圈/主机圈/中文圈/广告圈/XX圈. 这圈那圈, 圈你妹 转载/贴链接的消息仅表示… |
@@ -256,9 +256,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 
 <a id="ch-news"></a>
 
-### News & Media
+### 新闻资讯
 
-| Name | Subscribers | About |
+| 名称 | 订阅人数 | 简介 |
 | --- | ---: | --- |
 | [你不知道的内幕消息🅥](https://t.me/inside1024) | 107.1k | 一些你不知道的内幕消息，最新资讯、大公司负面、时政财经、网友发布等高质量消息。 投稿/合作： @insi… |
 | [电报时报](https://t.me/times001) | 84.7k | 投稿点频道左下角对话图标 |
@@ -282,9 +282,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 | [乌鸦观察](https://t.me/bigcrowdev) | 10.6k | 不定期推送新闻和杂谈；您的订阅、投稿和转发是对我们最大的支持； 有任何事宜欢迎通过 @big_crow_bot… |
 
 <details>
-<summary>Show 29 more</summary>
+<summary>展开其余 29 个</summary>
 
-| Name | Subscribers | About |
+| 名称 | 订阅人数 | 简介 |
 | --- | ---: | --- |
 | [Google](https://t.me/google) | 10.3k | This is not an official Google channel. The owner has no intention of confusing subscribers. |
 | [LetITFly News](https://t.me/LetITFlyW) | 9.8k | @LetITFly 的频道，主题包括但不限于 Android、Windows、Web、消费电子相关，吹水为主。 愿各位始终享… |
@@ -320,9 +320,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 
 <a id="ch-tech"></a>
 
-### Tech & AI
+### 科技与 AI
 
-| Name | Subscribers | About |
+| 名称 | 订阅人数 | 简介 |
 | --- | ---: | --- |
 | [在花🎗️科技圈🎄](https://t.me/TestFlightCN) | 294k | 分享 科技、AI、数码、互联网及前沿资讯，分享见闻与实用内容。 📌 群规 • 文明交流，理性讨论 • 禁止… |
 | [Cocoon](https://t.me/cocoon) | 167.9k |  |
@@ -346,9 +346,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 | [科技圈的日常](https://t.me/misakatech) | 18.2k | 科技圈内的大事小事 吹水群: @UntitledGroup |
 
 <details>
-<summary>Show 38 more</summary>
+<summary>展开其余 38 个</summary>
 
-| Name | Subscribers | About |
+| 名称 | 订阅人数 | 简介 |
 | --- | ---: | --- |
 | [ChatGPT 精选](https://t.me/awesomechatgpt) | 15.8k | ChatGPT 精选资源 |
 | [XDA-Hub](https://t.me/xdadevelopershub) | 9.5k | Find your Telegram group here! |
@@ -393,9 +393,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 
 <a id="ch-dev"></a>
 
-### Development
+### 编程与开发
 
-| Name | Subscribers | About |
+| 名称 | 订阅人数 | 简介 |
 | --- | ---: | --- |
 | [Linuxgram 🐧](https://t.me/linuxgram) | 72.4k | News and info from the Linux world 🐧 📨 linuxgr4m@gmail.com 📨 💸 If you want to support Linuxg… |
 | [The Devs](https://t.me/thedevs) | 31.7k | Developers community on Telegram. https://thedevs.network Jobs: @thehire Have something to share… |
@@ -419,9 +419,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 | [Android Weekly Update ⚡️](https://t.me/update4weekly) | 5.2k | 一份 Android 行业动态分析专栏计划 / 周报。 个人 Channel。 📮 反馈邮箱：safari1@studiomockup.ink… |
 
 <details>
-<summary>Show 12 more</summary>
+<summary>展开其余 12 个</summary>
 
-| Name | Subscribers | About |
+| 名称 | 订阅人数 | 简介 |
 | --- | ---: | --- |
 | [pythonista 3 脚本通知频道](https://t.me/pythonista3jiaoben) | 1.8k | 群：t.me/Pythonista3jiaoliuqun |
 | [Linux中国](https://t.me/linuxdotcn) | 1.7k | Linux 中国官方 Telegram 频道 |
@@ -440,9 +440,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 
 <a id="ch-resources"></a>
 
-### Software & Resources
+### 软件与资源
 
-| Name | Subscribers | About |
+| 名称 | 订阅人数 | 简介 |
 | --- | ---: | --- |
 | [ahhhhfs｜A姐分享](https://t.me/abskoop) | 301.1k | A姐分享订阅频道 分享资源、影视、软件和福利等有趣的东西。 所有内容均发布在：https://www.ahhhhfs.c… |
 | [阿里云盘发布频道](https://t.me/shareAliyun) | 196k | 和谐、友爱的阿里云盘分享交流频道，每个人在这里都可以分享自己想分享的资源。 禁止GHS 流量卡： @iiS… |
@@ -466,9 +466,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 | [优质「资源」收藏夹](https://t.me/meiriyishu) | 15.6k | 收藏高质量资料，帮助你获取优质资源。 |
 
 <details>
-<summary>Show 25 more</summary>
+<summary>展开其余 25 个</summary>
 
-| Name | Subscribers | About |
+| 名称 | 订阅人数 | 简介 |
 | --- | ---: | --- |
 | [Price Tag](https://t.me/appfans) | 14.5k | 推荐 App 限免降价，推送好物好券 公众号：PriceTag发现好应用 微博：PriceTag 应用推荐 Twitter：@Get… |
 | [PDF资料](https://t.me/pdf_001) | 14.4k | 读秀/超星/全国图书馆咨询联盟/百度文库 全网资料咨询、搜索 现可提供2019年1月前，中国大陆出版图书的… |
@@ -500,9 +500,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 
 <a id="ch-video"></a>
 
-### Movies & Music
+### 影视与音乐
 
-| Name | Subscribers | About |
+| 名称 | 订阅人数 | 简介 |
 | --- | ---: | --- |
 | [阿里、夸克、百度网盘4K影视资源](https://t.me/aliyun_4k_movies) | 222.5k | 欢迎你来到4K影视频道，频道管理都是影视爱好者，主要分享以4K画质为主的电影、电视剧、纪录片、动画等… |
 | [4K影视屋(分屋）-蓝光无损电影](https://t.me/dianying4K) | 89.1k | 广告建议 @pinuo_bot |
@@ -526,9 +526,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 | [Moviebox premium free](https://t.me/movieboxpro00) | 4.7k | Moviebox updates and more ... |
 
 <details>
-<summary>Show 16 more</summary>
+<summary>展开其余 16 个</summary>
 
-| Name | Subscribers | About |
+| 名称 | 订阅人数 | 简介 |
 | --- | ---: | --- |
 | [&'a ::rynco::UntitledChannel](https://t.me/rynif) | 4.6k | 西郊林密无处去，北城雾沉晚风凉。 本频道是： - 推送任何有趣的东西的地方 - 偶尔可以看纸片小姐姐的… |
 | [Netflix 影片介绍](https://t.me/NetflixFirst) | 2.4k |  |
@@ -551,9 +551,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 
 <a id="ch-books"></a>
 
-### Books & Learning
+### 读书与学习
 
-| Name | Subscribers | About |
+| 名称 | 订阅人数 | 简介 |
 | --- | ---: | --- |
 | [电子书/听书/期刊/课程资源](https://t.me/sharebooks4you) | 135k | 商务 @msgmenow_bot 搜书 @sharing_books4u 导航 https://t.me/sharebooks4you/7 |
 | [Legado｜开源阅读｜频道](https://t.me/legado_channels) | 93k | 频道内发布小说推文、阅读APK、书源、主题字体及部分阅读重要通知等。 - 频道导航（若失效看置顶即可）… |
@@ -577,9 +577,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 | [zread (推) - 什么书值得读 📚](https://t.me/zreadpush) | 8k | 或许你正在寻觅， 那一隅祥和。 或许你正在等待， 那心之静谧。 群组交流 @zread 阅读伴侣 @zreadBot… |
 
 <details>
-<summary>Show 27 more</summary>
+<summary>展开其余 27 个</summary>
 
-| Name | Subscribers | About |
+| 名称 | 订阅人数 | 简介 |
 | --- | ---: | --- |
 | [NFW](https://t.me/NewsFW) | 6.8k | News for Work, Not for Work. 附属群组/稿件集散： @NewsHub0fw @NewsFW 是 ForWork 系列旗下频道： h… |
 | [《一天世界》博客](https://t.me/yitianshijie) | 6k | 新文章上线提醒及其它。博客地址：https://blog.yitianshijie.net |
@@ -613,9 +613,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 
 <a id="ch-vpn"></a>
 
-### VPN & Proxy
+### 网络与代理
 
-| Name | Subscribers | About |
+| 名称 | 订阅人数 | 简介 |
 | --- | ---: | --- |
 | [Free Telegram proxy](https://t.me/proxyme) | 261.6k | Free proxies for Telegram |
 | [科学上网观察与机场测速](https://t.me/jichangtj) | 136.3k | #机场推荐 #机场测速 #机场评测 /观察/点评，科学上网和科技相关新闻资讯； #机场推荐 : http://bit.ly… |
@@ -639,9 +639,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 | [品云☁️机场导航](https://t.me/PinYunPs) | 19.3k | 细品各种云☁️ 对线群组：@PinYunYes 品云导航：https://52.mk 品云推特：@PinYunYes 送 测 Bot：@PinYu… |
 
 <details>
-<summary>Show 44 more</summary>
+<summary>展开其余 44 个</summary>
 
-| Name | Subscribers | About |
+| 名称 | 订阅人数 | 简介 |
 | --- | ---: | --- |
 | [Clash for Windows 汉化公告板](https://t.me/ClashR_for_Windows_Channel) | 19.3k | 讨论组：https://t.me/+Se4RSc06w8QK1HiS Clash汉化补丁项目地址：https://github.com/BoyceLig/Clash_… |
 | [晚来天欲雪 🅥 🌈🌝🐳🏳️‍🌈 limbopro.com 🔗](https://t.me/limboprossr) | 17.9k | 关注频道，涨姿势，不失联。 新人必看 https://t.me/limboprossr/1389 联系毒奶 @limboprobot 春潮🚗频… |
@@ -692,9 +692,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 
 <a id="ch-crypto"></a>
 
-### Crypto & Finance
+### 加密与金融
 
-| Name | Subscribers | About |
+| 名称 | 订阅人数 | 简介 |
 | --- | ---: | --- |
 | [Notcoin Community](https://t.me/notcoin) | 7.3M | notcoin.org |
 | [Binance Announcements](https://t.me/binance_announcements) | 3M | Binance Official English Group @binanceexchange Binance Official Chinese Group @BinanceChinese B… |
@@ -718,9 +718,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 | [Paypal](http://t.me/paypal_us) | 550 |  |
 
 <details>
-<summary>Show 1 more</summary>
+<summary>展开其余 1 个</summary>
 
-| Name | Subscribers | About |
+| 名称 | 订阅人数 | 简介 |
 | --- | ---: | --- |
 | [跑路公告板](https://t.me/Paolutongzhi) | 201 |  |
 
@@ -728,9 +728,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 
 <a id="ch-wallpaper"></a>
 
-### Wallpapers & Art
+### 壁纸与美图
 
-| Name | Subscribers | About |
+| 名称 | 订阅人数 | 简介 |
 | --- | ---: | --- |
 | [PIXIV站每日 Top50搬运\|动漫\|ACG\|二次元\|每日精选图片\|動漫\|P站](https://t.me/pixiv_top50) | 92.3k | 搬運PIXIV每天綜合排行榜前50圖片資源，不定時更新。 圖片順序為圖片第一次上榜時當天的排名順序。 圖… |
 | [🧸心情文案吧｜素材｜壁纸｜头像](https://t.me/sucai939) | 64.7k | 🌸心心念念是旧人🌸 🌸笔笔写下是旧情🌸 每日更新，你的关注，是我最大的动力！ 💎商务合作： @goodjia… |
@@ -754,9 +754,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 | [⭐️My Desctop](https://t.me/PhoneDesctop) | 1.3k | Обои для iPhone и Android. Космос, природа и минимализм для экрана блокировки. X: https://x.com/… |
 
 <details>
-<summary>Show 2 more</summary>
+<summary>展开其余 2 个</summary>
 
-| Name | Subscribers | About |
+| 名称 | 订阅人数 | 简介 |
 | --- | ---: | --- |
 | [一个自由的画室(大概)\|Channel](https://t.me/free_stusio) | 366 | &gt; 这里有一个附属群组--&gt; t.me/just_a_free_studio 一个公开的图像载体展示处，记录任何人的任何作品… |
 | [g_wallpapers](https://t.me/G_Wallpapers) | 140 |  |
@@ -765,9 +765,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 
 <a id="ch-fun"></a>
 
-### Fun & Entertainment
+### 搞笑与娱乐
 
-| Name | Subscribers | About |
+| 名称 | 订阅人数 | 简介 |
 | --- | ---: | --- |
 | [奇趣百科💥](https://t.me/qiqubaike) | 237.9k | 🔻收录新鲜事🔻 每日精选推送//网络趣味收藏夹⭐ 新闻 \|吃瓜 \|沙雕 \|实拍 \|娱乐 \|搞笑 \| 发布内容不做… |
 | [嗶咔漫畫頻道 Picacomic Channel](https://t.me/PicACG) | 192.4k | 嗶咔漫畫官方頻道，由官方及官方授權者營運。 請即訂閱本頻道以取得嗶咔的最新資訊（以及各種奇怪的東… |
@@ -791,9 +791,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 | [Steam快讯](https://t.me/steamsteam) | 15.3k |  |
 
 <details>
-<summary>Show 35 more</summary>
+<summary>展开其余 35 个</summary>
 
-| Name | Subscribers | About |
+| 名称 | 订阅人数 | 简介 |
 | --- | ---: | --- |
 | [〄FW](https://t.me/JISFW) | 12.9k | For Work 系列频道 梗频道： @JISFW 图频道： @GfWR16 读频道： @NewsFW 妹频道： @GfW3DS AI频道： @g… |
 | [瞎玩菌 #SFW](https://t.me/blindgamer) | 10.9k | 🕹 聚焦 PC / 主机游戏，分享游戏见闻，晒趣图，赏视频。 🗣 加入玩家群组，一起聊天、组队、吐槽皆可，… |
@@ -835,9 +835,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 
 <a id="ch-deals"></a>
 
-### Deals & Freebies
+### 羊毛与优惠
 
-| Name | Subscribers | About |
+| 名称 | 订阅人数 | 简介 |
 | --- | ---: | --- |
 | [\[合租通知\] Netflix\|YouTube\|Spotify\|office365\|Hbo\|Surge\|美剧\|等音乐影视聊天机场电影盒子](https://t.me/hezu2) | 99.9k | 好物、街拍、软件、Apple、EXE、小说、搞笑、资源、视频、中文、Google、返利、二次元、自拍、机场、鉴… |
 | [VPS信号旗播报](https://t.me/vps_xhq) | 51.6k | VPS新闻频道，VPS信号旗是即时发布简要讯息的小组织，关注VPS和通信自由。为你甄选最具价值的信息，提… |
@@ -861,9 +861,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 | [iOS限免&降价](https://t.me/apps_share) | 5k | 投稿：@Apps_Share_bot 群组：@Appshare_Group 榜单：https://t.me/Apps_Share/1807 |
 
 <details>
-<summary>Show 9 more</summary>
+<summary>展开其余 9 个</summary>
 
-| Name | Subscribers | About |
+| 名称 | 订阅人数 | 简介 |
 | --- | ---: | --- |
 | [🎏彼岸羊毛薅到底捡漏优惠组🛒](https://t.me/lycorisstore) | 4.7k | 高质量优惠活动信息时报！！不错过任何好价商品！ 期待各位加入！！ 「招待不周」 本群淘宝食用方法：… |
 | [亚马逊 Amazon 每日热销、降价榜](https://t.me/amazonhotevery) | 4.2k | 推送亚马逊的每日热销榜、降价榜，以及双11、黑五特价信息。 内容包括亚马逊美国、亚马逊日本、亚马逊… |
@@ -879,9 +879,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 
 <a id="ch-dir"></a>
 
-### Directories
+### 导航与目录
 
-| Name | Subscribers | About |
+| 名称 | 订阅人数 | 简介 |
 | --- | ---: | --- |
 | [GroupOwnerBots](https://t.me/GroupOwnerBots) | 24k | Just useful bots for group owners. |
 | [電報群組廣播](https://t.me/FOCUSTELEGRAMGROUPLINK) | 17k | 本頻道只推送淨成員150以上的群組，新的群組在 @linkpush 頻道推送，敬請關注. 如果你有新建立的群組希… |
@@ -894,9 +894,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 
 <a id="ch-jobs"></a>
 
-### Jobs & Remote Work
+### 求职与远程
 
-| Name | Subscribers | About |
+| 名称 | 订阅人数 | 简介 |
 | --- | ---: | --- |
 | [DeJob—Web3招聘求职频道📮](https://t.me/dejob_official) | 48.9k | DeJob｜Web3 & AI 专业服务平台 64K+用户 · 1,970+ Web3企业 🌐 dejob.ai 📢 中文 @DeJob_official @De… |
 | [远程工作者](https://t.me/remote_cn) | 26.3k | --- 分享国内远程工作相关的文章、讨论和工作机会等。 https://remote-china.com/ |
@@ -907,9 +907,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 
 <a id="ch-life"></a>
 
-### Life & Blogs
+### 生活与随笔
 
-| Name | Subscribers | About |
+| 名称 | 订阅人数 | 简介 |
 | --- | ---: | --- |
 | [APPDO 数字生活指南](https://t.me/appdodo) | 41.1k | 💡互联网/数码/App/羊毛/相机/数字指南 📨商务联系：@appdo_bot （唯一，谨防诈骗） 📰独立网站：appdo… |
 | [Think Positive Words](https://t.me/thinkpositivewords) | 35.4k | Daily Positive, Inspirational & Motivational quotes! 🌟The best channel to lift your spirits up!… |
@@ -933,9 +933,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 | [中年人生存报告](https://t.me/dogdairy) | 14.5k | 关于职场、生活、创业、30+、失业、中年生活、夫妻关系等。投稿/合作： @inside1024_bot |
 
 <details>
-<summary>Show 89 more</summary>
+<summary>展开其余 89 个</summary>
 
-| Name | Subscribers | About |
+| 名称 | 订阅人数 | 简介 |
 | --- | ---: | --- |
 | [Find Blog👁发现博客](https://t.me/findblog) | 13.6k | 👀发现优秀的博客与创作者 发现博客，文章筛选，和博客有关的一切 一个收录优秀博客的地方 #Blog #Life… |
 | [404 KIDS SEE GHOSTS (生产力之王版](https://t.me/isaiahsystem) | 13.6k | 科技丨社科哲丨泛文化与艺术 Group: @ghosttown666 Contact: @madebyblackstack |
@@ -1031,9 +1031,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 
 <a id="ch-other"></a>
 
-### Others
+### 其他
 
-| Name | Subscribers | About |
+| 名称 | 订阅人数 | 简介 |
 | --- | ---: | --- |
 | [Notification Sounds](https://t.me/customnotificationsounds) | 74.3k |  |
 | [ASMR CHAOS 视转音\|瞎逛\|正经☄️](https://t.me/asmrforme) | 48.9k | 广告合作请找 @asmrhezuo 不要跑评论区刷屏引流影响交流哦 交流群 https://t.me/+fXxmXLFNf7w5NDA1 |
@@ -1050,15 +1050,15 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 
 <a id="group"></a>
 
-## Groups
+## 群组
 
-*439 groups, sorted by member count inside each category.*
+*共 439 个群组，每个分类内按成员数从高到低排列。*
 
 <a id="gr-vpn"></a>
 
-### VPN & Proxy
+### 翻墙与代理
 
-| Name | Members | About |
+| 名称 | 成员数 | 简介 |
 | --- | ---: | --- |
 | [Shadowrocket](https://t.me/shadowrocketapp) | 125.9k | Shadowrocket 仅支持 Apple 平台 ⚠️ 提问前请先查看已知教程，友好、平等交流，避免争吵 ⚠️ 允许讨论其… |
 | [Quantumult X](https://t.me/QuanXApp) | 54.5k | Quantumult X 交流群 ⚠️群规如下，如有违反，立ban不解 🈲 政治，包括带节奏，擦边球等 🈲 盗版，包括… |
@@ -1082,9 +1082,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 | [科学上网技术研究会👨‍💻](https://t.me/kxswjs) | 13.2k | 文明和谐，诚信友善，自由平等，公正守纪。 ========注意事项======== ⚠️禁止政治宗教、黄赌毒等话题。… |
 
 <details>
-<summary>Show 59 more</summary>
+<summary>展开其余 59 个</summary>
 
-| Name | Members | About |
+| 名称 | 成员数 | 简介 |
 | --- | ---: | --- |
 | [Hiddify Discussion](https://t.me/hiddify_board) | 13.2k | Hiddify, Internet Freedom Solution Supporting: 🎯 Mieru 🎯 Naive 🎯 xHTTP 🎯 HTTPUpgrade 🎯 Shad… |
 | [Clash Party讨论群(原 Mihomo Party)](https://t.me/mihomo_party_group) | 12.3k | 群内Ai反广告，被封请联系管理员或私信@imparty_bot ---------------------------- 📣 关注公告频道：… |
@@ -1150,9 +1150,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 
 <a id="gr-software"></a>
 
-### Software & Gadgets
+### 软件与搞机
 
-| Name | Members | About |
+| 名称 | 成员数 | 简介 |
 | --- | ---: | --- |
 | [Google Drive 无限容量](https://t.me/google_drive) | 21k | 本群提供无限容量 Google Drive 申请方法、大电影小电影电子书无损音乐等资源。 This group provides w… |
 | [iBeta 尝鲜派 \| 官方群](https://t.me/ibetame) | 16.3k | iBeta 尝鲜派（iBeta.me）的官方群组。欢迎大家关注 @ibeta_channel |
@@ -1176,9 +1176,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 | [macOS 交流组](https://t.me/macoser) | 3k | Setapp 开车、二手软件交易、使用经验交流 |
 
 <details>
-<summary>Show 51 more</summary>
+<summary>展开其余 51 个</summary>
 
-| Name | Members | About |
+| 名称 | 成员数 | 简介 |
 | --- | ---: | --- |
 | [Pin apps](https://t.me/PinTG) | 2.9k | 在这里讨论 Pin 和 JSBox 等应用 📌提问前最好先看一下已发布的一些教程 📌平等而友好地交谈，撕逼请不… |
 | [flomo浮墨卡片笔记](https://t.me/flomoapp) | 2.8k | flomoapp.com 官方群 |
@@ -1236,9 +1236,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 
 <a id="gr-dev"></a>
 
-### Dev & Tech
+### 编程与技术
 
-| Name | Members | About |
+| 名称 | 成员数 | 简介 |
 | --- | ---: | --- |
 | [Python](https://t.me/Python) | 91.7k | You will be muted until you read the rules. Read them! @Rules_for_Python A group about the Pytho… |
 | [程序员资源分享社区](https://t.me/joinchat/FwAZpxdwmTHP2W1sPydPAQ) | 29.9k |  |
@@ -1262,9 +1262,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 | [中文独立博客](https://t.me/indieBlogs) | 2k | Chinese independent blogs |
 
 <details>
-<summary>Show 23 more</summary>
+<summary>展开其余 23 个</summary>
 
-| Name | Members | About |
+| 名称 | 成员数 | 简介 |
 | --- | ---: | --- |
 | [XDA Labs](https://t.me/xda_feed) | 1.7k | This group is for Labs support/OT/dev discussion. Be polite and speak English only. This is not… |
 | [\[CN\]Flutter Dev](https://t.me/FlutterCN) | 1.6k | Flutter 中文开发交流群\[非官方\] 官方群(EN):https://gitter.im/flutter/flutter |
@@ -1294,9 +1294,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 
 <a id="gr-vps"></a>
 
-### Hosting & VPS
+### 主机与服务器
 
-| Name | Members | About |
+| 名称 | 成员数 | 简介 |
 | --- | ---: | --- |
 | [搬瓦工 (BandwagonHost)](https://t.me/bandwagonhostgroup) | 13.6k | 搬瓦工中文网交流群，除了黄赌毒、政治、反动、清真、广告外，话题随意。禁止谩骂、人身攻击，禁止发布… |
 | [Synology/黑群晖用户群](https://t.me/nasfan) | 11.2k | 更多教程请访问论坛 https://www.openos.org |
@@ -1320,9 +1320,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 | [微软云(Azure)交流群](https://t.me/Balancer211) | 928 | v2ray机场推荐：高墙期间依然坚挺！50+ 全中转节点 全节点解锁 Netflix、HBONOW、Hulu ！✔️20元 一个月… |
 
 <details>
-<summary>Show 2 more</summary>
+<summary>展开其余 2 个</summary>
 
-| Name | Members | About |
+| 名称 | 成员数 | 简介 |
 | --- | ---: | --- |
 | [阿里云交流群](https://t.me/Balancer985) | 336 | v2ray机场推荐：高墙期间依然坚挺！国外场主搭建的全中转节点 50+节点 全节点解锁 Netflix、HBONOW、Hu… |
 | [No.1 Manila_服务器_优秀的服务器_服务器托管租用_](https://t.me/PHmanila) | 90 | 阿里云/腾讯云/华为云充值即送实名账号💥💥 AWS 谷歌代充提供账户 T级高防服务器 CDN 高防站群 回国专… |
@@ -1331,9 +1331,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 
 <a id="gr-media"></a>
 
-### Media & Streaming
+### 影视与流媒体
 
-| Name | Members | About |
+| 名称 | 成员数 | 简介 |
 | --- | ---: | --- |
 | [奈飞小铺官方合租群(群内不处理任何售后问题)](https://t.me/joinchat/V2Qxg-u4XncM3F9m) | 68.9k |  |
 | [Terminus 终点站 &lt;有问题看置顶和wiki\|注册时间请关注频道&gt;](https://t.me/EmbyPublic) | 55.9k | 终点站通知: https://t.me/embypub 白嫖指南: https://embywiki.911997.xyz 对Wiki有疑问先看置顶信息… |
@@ -1356,9 +1356,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 
 <a id="gr-books"></a>
 
-### Books & Reading
+### 读书与阅读
 
-| Name | Members | About |
+| 名称 | 成员数 | 简介 |
 | --- | ---: | --- |
 | [电子书/听书/期刊杂志/课程分享](https://t.me/sharing_books4u) | 49k | 商务 @msgmenow_bot 搜书 @sharing_books4u 导航 https://t.me/sharebooks4you/7 课程 https://t.me/sh… |
 | [小声读书 ☘️](https://t.me/what_youread) | 13.5k | Just AI and Read |
@@ -1376,9 +1376,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 
 <a id="gr-crypto"></a>
 
-### Crypto & Finance
+### 加密与金融
 
-| Name | Members | About |
+| 名称 | 成员数 | 简介 |
 | --- | ---: | --- |
 | [Binance English](https://t.me/binanceexchange) | 305k | Binance announcements: @binance_announcements Other Languages: Please type /communities in the c… |
 | [币安官方中文群](https://t.me/BinanceChinese) | 282k | 币安官方中文TG群 @BinanceChinese 谨防假冒！ 私聊您的都是骗子⚠️ 所有涉及黄、黑、赌、灰、政治的话… |
@@ -1402,9 +1402,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 | [EOS (Vaulta)](https://t.me/EOSproject) | 5.2k | If you are looking for Vaulta, go here: https://t.me/EOS_Global/1 🛑NO Spam 🛑NO Toxicity 🛑NO A… |
 
 <details>
-<summary>Show 7 more</summary>
+<summary>展开其余 7 个</summary>
 
-| Name | Members | About |
+| 名称 | 成员数 | 简介 |
 | --- | ---: | --- |
 | [FriendChCodeList](https://t.me/FriendChCodeList) | 3.8k | 一个频道友链交换处！ 大家可以通过 @FriendChCodeListManagerbot 进行投稿，介绍自己的频道！ 目前的… |
 | [加密货币与区块链讨论群](https://t.me/onBlockchain) | 2.7k | 加密货币与区块链频道： https://t.me/knowBlockchain |
@@ -1418,9 +1418,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 
 <a id="gr-telegram"></a>
 
-### Telegram & Clients
+### Telegram 与客户端
 
-| Name | Members | About |
+| 名称 | 成员数 | 简介 |
 | --- | ---: | --- |
 | [🤙 AyuGram MaxGround](https://t.me/ayugramchat) | 89.9k | 📈 Channel: @ayugram 🔬 FAQ: @AyuGramFAQ 💘 exteraGram: @exteraGram 😂 Memes: @ayugramfun 📚 Cro… |
 | [Telegram Themes](https://t.me/TelegramThemes) | 57.8k | Welcome to Telegram Themes! 🗣 Please use English so everyone can participate 🎨 Keep the topic T… |
@@ -1444,9 +1444,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 | [Telegram iOS Talk](https://t.me/TelegramiOStalk) | 4.3k | 🤠 Everyone is welcome to ask and answer 😌 Please be nice 🗣 Let's use English so everyone can p… |
 
 <details>
-<summary>Show 24 more</summary>
+<summary>展开其余 24 个</summary>
 
-| Name | Members | About |
+| 名称 | 成员数 | 简介 |
 | --- | ---: | --- |
 | [Telegram Android Talk](https://t.me/TelegramAndroidTalk) | 4.1k | 🤠 Everyone is welcome to ask and answer 😌 Please be nice 🗣 Let's use English so everyone can p… |
 | [Swiftgram Chat](https://t.me/swiftgramchat) | 3.6k | Discuss Swiftgram in English News - @swiftgram Beta - @SGBetaSlots Source Code and More - @Swift… |
@@ -1477,9 +1477,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 
 <a id="gr-community"></a>
 
-### Communities & Chat
+### 社区与闲聊
 
-| Name | Members | About |
+| 名称 | 成员数 | 简介 |
 | --- | ---: | --- |
 | [电报人:认识世界,认识社会,认识你自己](https://t.me/three001) | 55.7k | 群宗旨:信息分享,了解世界,强大自己 群规则 1.禁止人身攻击，违者禁言7天，攻击管理30天，不可水群 2.… |
 | [在花の茶馆🎗壹](https://t.me/GoogleFans) | 43.7k | 此群被Porn限制，新群：@zaihuaSpace 科技圈投稿：@zaihuabot 【莫谈国事】 大家多多分享 • 禁止推广/… |
@@ -1503,9 +1503,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 | [V2EX 后花园](https://t.me/joinchat/Bg3MFjv5FgYrWI0WqHDo8Q) | 8.2k |  |
 
 <details>
-<summary>Show 40 more</summary>
+<summary>展开其余 40 个</summary>
 
-| Name | Members | About |
+| 名称 | 成员数 | 简介 |
 | --- | ---: | --- |
 | [在花小茶馆🍵 🎄](https://t.me/zaihuachat) | 8.1k | 科技圈投稿：@zaihuabot 【莫谈国事】 大家多多分享 • 禁止推广/黑产/刷屏/色情/ NSFW • 禁止黄赌毒/宗… |
 | [左罗·TG·交流](https://t.me/zuoluotv) | 7.4k | ZUOLUOTV 专属交流群 ✅ 避免广告骚扰，请联系群主@luolei 说明来意，验证通过方可入群 TECH / TRAVEL… |
@@ -1552,9 +1552,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 
 <a id="gr-region"></a>
 
-### Local & Regional
+### 地区群
 
-| Name | Members | About |
+| 名称 | 成员数 | 简介 |
 | --- | ---: | --- |
 | [北京](https://t.me/beijingz) | 56.9k | 禁止传播谣言/盗版 禁止撕逼/谩骂/人身攻击 禁止广告/推广/黑产/灰产/暗网/刷屏/色情/开车/NSFW 导航搜… |
 | [泉城济南电报总群 🅥](https://t.me/jinan_tg) | 38.2k | ❗️本群禁止广告，广告必Ban！禁止所有违法犯罪行为 本群聊天获取钢镚，数量共享至开工群 @kaigong_tg… |
@@ -1575,9 +1575,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 
 <a id="gr-games"></a>
 
-### Games & Anime
+### 游戏与二次元
 
-| Name | Members | About |
+| 名称 | 成员数 | 简介 |
 | --- | ---: | --- |
 | [FARM CLICKER](https://t.me/clicker_farm) | 16.4k | 🌾 Farm Clicker: BUDAI — idle farm game on Telegram. Grow your farm, rank up and compete with yo… |
 | [ACG萌](https://t.me/acg_moe) | 5.5k | 二次元死宅の群聚处→讨论任何ACG相关话题（动漫，COS，二次元等） 请遵守以下群规定： - 请勿开漏点车… |
@@ -1589,9 +1589,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 
 <a id="gr-learning"></a>
 
-### Learning & Languages
+### 学习与语言
 
-| Name | Members | About |
+| 名称 | 成员数 | 简介 |
 | --- | ---: | --- |
 | [GIF 群聚地](https://t.me/GIFgroupTW) | 25.6k | 「血腥」「R-18」與「簡體」為禁發項目，動圖屬性交由管理群判定；灰色地帶管理群持保留解釋權力，勿有… |
 | [中英语言学习 \| Learning Chinese & English](https://t.me/LinguisticAcademy) | 2.6k | 1. 本群旨在汉语和英语的学习 2. 你可以聊任何话题，但请不要让人感到不适 3. 请带着爱帮助别人，或者… |
@@ -1601,9 +1601,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 
 <a id="gr-life"></a>
 
-### Life & Hobbies
+### 生活与兴趣
 
-| Name | Members | About |
+| 名称 | 成员数 | 简介 |
 | --- | ---: | --- |
 | [Google Voice 交流群](https://t.me/googlevoice) | 12.7k | 讨论 Google Voice 号码使用的方法、技巧，以及提供相关服务资讯、商家介绍等 不允许任何推广（仅 GV… |
 | [全球Sim卡爱好者交流群](https://t.me/simfans) | 10.3k | 全球Sim卡爱好者交流园地！ 官方频道: @kayouhome 购买香港澳门日本卡联系: @hkmovie666 若双向请用机… |
@@ -1625,9 +1625,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 
 <a id="gr-deals"></a>
 
-### Deals & Freebies
+### 羊毛与优惠
 
-| Name | Members | About |
+| 名称 | 成员数 | 简介 |
 | --- | ---: | --- |
 | [好棒 🌈 羊毛超级搜](https://t.me/dajiajia) | 8.6k | 捡漏线报QQ微信群 https://jinshuju.net/f/tZwNdJ ⬇️羊王🐏频道 @yangwangpindao 🌈 羊毛超级搜群组 @d… |
 | [Telegram 抽奖活动索引](https://t.me/cnlottery_123) | 7.3k | 方便好用、公平公正的 Telegram 群组抽奖工具。 Telegram 抽奖活动助手 @cnLottery_bot Telegram 抽奖… |
@@ -1639,9 +1639,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 
 <a id="gr-jobs"></a>
 
-### Jobs & Remote Work
+### 求职与远程
 
-| Name | Members | About |
+| 名称 | 成员数 | 简介 |
 | --- | ---: | --- |
 | [💻☕️ Jobs_IT](https://t.me/jobs_it) | 11k | @jobs_it :: International IT jobs portal. Please read the rules in the pinned message! Direct me… |
 | [DeJob求职交流群](https://t.me/dejob_official_group) | 4.3k | DeJob｜Web3 & AI 专业服务平台 64K+用户 · 1,970+ Web3企业 🌐 dejob.ai 📢 中文 @DeJob_official @De… |
@@ -1650,9 +1650,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 
 <a id="gr-other"></a>
 
-### Others
+### 其他
 
-| Name | Members | About |
+| 名称 | 成员数 | 简介 |
 | --- | ---: | --- |
 | [Vedio Talk](https://t.me/VedioTalkGroup) | 6.6k |  |
 | [mini club](https://t.me/Orz_mini) | 6.3k | mini频道：https://t.me/Orzmini |
@@ -1663,15 +1663,15 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 
 <a id="bot"></a>
 
-## Bots
+## 机器人
 
-*390 bots, sorted by monthly users inside each category.*
+*共 390 个机器人，每个分类内按月活人数从高到低排列。*
 
 <a id="bot-search"></a>
 
-### Search
+### 综合搜索
 
-| Name | Monthly users | About |
+| 名称 | 月活人数 | 简介 |
 | --- | ---: | --- |
 | [Yandex Image Search](https://t.me/pic) | 4.6M |  |
 | [Foursquare](https://t.me/foursquare) | 3.8M | This bot can help you find restaurants and other places nearby and send their addresses to frien… |
@@ -1695,9 +1695,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 | [Telegram Channels Bot](https://t.me/tchannelsbot) | — | 索引了很多 Channel, 可以寻找自己感兴趣的 Channel |
 
 <details>
-<summary>Show 3 more</summary>
+<summary>展开其余 3 个</summary>
 
-| Name | Monthly users | About |
+| 名称 | 月活人数 | 简介 |
 | --- | ---: | --- |
 | [Telegram Explorer](https://t.me/ExploreTelegramBot) | — | 查找bot,频道,群,贴纸等 |
 | [Telegram Store Bot](https://t.me/storebot) | — | 机器人商店，索引了各种机器人，可以寻找自己感兴趣的 |
@@ -1707,9 +1707,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 
 <a id="bot-admin"></a>
 
-### Group Admin
+### 群组管理
 
-| Name | Monthly users | About |
+| 名称 | 月活人数 | 简介 |
 | --- | ---: | --- |
 | [Group Help](https://t.me/GroupHelpBot) | 2.6M | 根据自己群组的需要设定一系列的自动化内容，如欢迎语、跳转到社媒账号或独立站、删除信息、警告用户等 |
 | [Rose](https://t.me/missrose_bot) | 2.2M | Powerful group mod bot. Updates: @RoseNews. Get your own: @RoseClone_bot 7b6dX3nE25xrfNViEKZHL9w… |
@@ -1733,9 +1733,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 | [入群验证机器人](https://t.me/P4CaptchaBot) | 12.2k | 验证机器人，四个汉字验证码 |
 
 <details>
-<summary>Show 47 more</summary>
+<summary>展开其余 47 个</summary>
 
-| Name | Monthly users | About |
+| 名称 | 月活人数 | 简介 |
 | --- | ---: | --- |
 | [广告杀手 🥷🏻](https://t.me/GuangGaoShaShouBot) | 11.9k | 本机器人专业封杀中文广告内容以及广告号 |
 | [LookOn 极速版1.7](https://t.me/LookOnbot) | 11.7k | 广告杀手,只需要删除消息即可协助群管理清除广告,另有众多实用功能,包括禁止关联频道置顶,封杀病毒文件… |
@@ -1789,9 +1789,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 
 <a id="bot-channel"></a>
 
-### Channel Tools
+### 频道运营
 
-| Name | Monthly users | About |
+| 名称 | 月活人数 | 简介 |
 | --- | ---: | --- |
 | [Channel Help](https://t.me/chelpbot) | 2M | Most complete channel bot: post with buttons and PREMIUM EMOJI, welcome message, recurring posts… |
 | [Tribute](https://t.me/subscribeappbot) | 2M | Monetize content through donations and subscriptions. News: @TributeNewsEN TRBT Limited https://… |
@@ -1815,9 +1815,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 | [CommentBot](https://t.me/bakalztbot) | — | 频道消息添加点赞和评论按钮 |
 
 <details>
-<summary>Show 7 more</summary>
+<summary>展开其余 7 个</summary>
 
-| Name | Monthly users | About |
+| 名称 | 月活人数 | 简介 |
 | --- | ---: | --- |
 | [Crosser Bot](https://t.me/crosser_bot) | — | Анализ аудитории каналов и чатов: живые подписчики и боты. Очистка и защита от накрутки. |
 | [Help Limitati Bot](https://t.me/LimitatiBot) | — | 生成私聊机器人 |
@@ -1831,9 +1831,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 
 <a id="bot-giveaway"></a>
 
-### Giveaways
+### 抽奖与活动
 
-| Name | Monthly users | About |
+| 名称 | 月活人数 | 简介 |
 | --- | ---: | --- |
 | [LuckyStar · Giveaway Bot](https://t.me/myluckystar8_bot) | 44.6k | Telegram giveaways, red packets & group tools · @LuckyStar9988 · @MyLuckyStar6 · luckystargift.c… |
 | [Sub&Invite](https://t.me/subinvitebot) | 14.6k | 🚀 Create a competition with invitations and tasks! 🇷🇺 @subinvite_ru 🇬🇧 @subinvite_en 🧑‍💻 subi… |
@@ -1853,9 +1853,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 
 <a id="bot-download"></a>
 
-### Media Download
+### 下载与解析
 
-| Name | Monthly users | About |
+| 名称 | 月活人数 | 简介 |
 | --- | ---: | --- |
 | [Tik Tok Downloader](https://t.me/downloader_tiktok_bot) | 3.2M | Admin: @NikitaBrown Send a link and get the video without watermark, fast and up to 2 GB. |
 | [SaveOFF \| TikTok Downloader](https://t.me/saveoffbot) | 2.7M | Our bot is designed to help you download videos and audio from any social media. Adm: @alexmboss |
@@ -1879,9 +1879,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 | [Reddit Downloader](https://t.me/reddit_download_bot) | 13.3k | Reddit视频下载器 |
 
 <details>
-<summary>Show 15 more</summary>
+<summary>展开其余 15 个</summary>
 
-| Name | Monthly users | About |
+| 名称 | 月活人数 | 简介 |
 | --- | ---: | --- |
 | [CloudMusicDownloader](https://t.me/Music163bot) | 10.3k | 支持网易云音乐下载 |
 | [\[DOWN\] Spotify Music Downloader](https://t.me/SpotifyMusicDownloaderBot) | — | Spotify Music Downloader |
@@ -1903,9 +1903,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 
 <a id="bot-media"></a>
 
-### Media & Books
+### 影音与阅读
 
-| Name | Monthly users | About |
+| 名称 | 月活人数 | 简介 |
 | --- | ---: | --- |
 | [一起搜电影](https://t.me/Cctv365bot) | 100.7k | 电影搜索机器人 |
 | [Classical Music](https://t.me/music) | 89.6k | This bot can help you find beautiful classical music. |
@@ -1914,9 +1914,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 
 <a id="bot-ai"></a>
 
-### AI Assistants
+### AI 助手
 
-| Name | Monthly users | About |
+| 名称 | 月活人数 | 简介 |
 | --- | ---: | --- |
 | [ChatGPT \| Nano Banana \| Seedance](https://t.me/gpt4telegrambot) | 3M | The all-in-one AI bot: ChatGPT, Claude, Gemini, DeepSeek, Midjourney, etc. Join us: @perplexity |
 | [Mira](https://t.me/mira_ibot) | 826.2k | Personal AI agent that turns conversations into actions. Channel @miramedia_en Support @mira_sup… |
@@ -1933,9 +1933,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 
 <a id="bot-translate"></a>
 
-### Translation
+### 翻译与语言
 
-| Name | Monthly users | About |
+| 名称 | 月活人数 | 简介 |
 | --- | ---: | --- |
 | [Yandex Translate](https://t.me/YTranslateBot) | 44.4k | 翻译消息 |
 | [Transcriber Bot](https://t.me/transcriber_bot) | 36.7k | This bot transcribes voice messages and pictures into text. @Transcriber_botNewsChannel & @trans… |
@@ -1954,9 +1954,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 
 <a id="bot-tools"></a>
 
-### Utilities
+### 工具与查询
 
-| Name | Monthly users | About |
+| 名称 | 月活人数 | 简介 |
 | --- | ---: | --- |
 | [User Info • Get ID • IDbot](https://t.me/userinfobot) | 640.1k | 🔍 Shows the user’s basic information @dostoyno by g.media |
 | [VoteBot](https://t.me/vote) | 138.1k | 投票机器人，新建一个投票发布在群里，每一次投票都是实时显示结果的，结果会以十分直观的方式展示 |
@@ -1980,9 +1980,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 | [Alert Bot](https://t.me/alertbot) | — | Use this bot to create simple alerts. |
 
 <details>
-<summary>Show 27 more</summary>
+<summary>展开其余 27 个</summary>
 
-| Name | Monthly users | About |
+| 名称 | 月活人数 | 简介 |
 | --- | ---: | --- |
 | [ASCII2D bot](https://t.me/ascii2d_bot) | — | Ascii2d Bot |
 | [Beemo](https://t.me/PTRankBot) | — | 可以帮助你搜索和分享 iOS/macOS 应用，只需要在聊天框输入 @PTRankBot 和关键字，等待几秒就会出现搜… |
@@ -2016,9 +2016,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 
 <a id="bot-storage"></a>
 
-### Files & Storage
+### 文件与存储
 
-| Name | Monthly users | About |
+| 名称 | 月活人数 | 简介 |
 | --- | ---: | --- |
 | [NSW Torrent Library](https://t.me/switch_library_bot) | 162.6k | All our projects: https://nswtl.info Our chat: https://t.me/NSW_TorrentLibrary_2 Click Start to… |
 | [Fake Mail](https://t.me/fakemailbot) | 89.5k | Create hundreds of email address and receive unlimited mails everything just under 1second. Join… |
@@ -2041,9 +2041,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 
 <a id="bot-rss"></a>
 
-### RSS & Feeds
+### RSS 订阅
 
-| Name | Monthly users | About |
+| 名称 | 月活人数 | 简介 |
 | --- | ---: | --- |
 | [AximoBot \| RSS & Social Media Forwarder](https://t.me/aximobot) | 17.1k | 📡 AximoBot Top RSS & Social Media Forwarder (TikTok, Instagram, YouTube, Twitter, Reddit, Faceb… |
 | [El Monitorro - Feed Reader](https://t.me/el_monitorro_bot) | — | El Monitorro is Feed Reader. Type /help to see available commands. Join https://t.me/el_monitorr… |
@@ -2063,9 +2063,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 
 <a id="bot-crypto"></a>
 
-### Crypto & Wallets
+### 加密与钱包
 
-| Name | Monthly users | About |
+| 名称 | 月活人数 | 简介 |
 | --- | ---: | --- |
 | [Crypto Bot](https://t.me/cryptobot) | 1.5M | Use @CryptoBot to buy, sell, store, @send and pay with cryptocurrency right in Telegram. |
 | [Bitpapa](https://t.me/bitpapa_bot) | 764k | Use @Bitpapa_bot to buy, sell, store and pay with cryptocurrency directly in Telegram |
@@ -2089,9 +2089,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 | [TAPNOR加密货币量化交易📶bot](https://t.me/jasonbtccryptobot) | 12.7k | 🔥TAPNOR QUANT 加密货币量化机器人，精准合约现货策略发布，量化信号。 点进来，帮你抓住行情，马上赚… |
 
 <details>
-<summary>Show 12 more</summary>
+<summary>展开其余 12 个</summary>
 
-| Name | Monthly users | About |
+| 名称 | 月活人数 | 简介 |
 | --- | ---: | --- |
 | [CryptoWhale](https://t.me/cryptowhalebot) | 11.5k | Crypto, Stocks, FX Pricing, Charting, & News Bot Channels Main: @WhaleBotAlerts Liqs: @WhaleBotR… |
 | [pepeboost_sol_bot](https://t.me/pepeboost_sol_bot) | 11.3k | 💰 Cashback up to 30%, with copy trading, auto sell, and limit orders support Follow us: x.com/P… |
@@ -2110,9 +2110,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 
 <a id="bot-fun"></a>
 
-### Games & Fun
+### 娱乐与游戏
 
-| Name | Monthly users | About |
+| 名称 | 月活人数 | 简介 |
 | --- | ---: | --- |
 | [Sounds](https://t.me/sounds) | 2.2M | @clips • @sounds • @texts • @statuses • @notmeme • @notmemes |
 | [QuotLy](https://t.me/quotlybot) | 674.7k | I'll help create a quote from the message. To do this, write in response to the message /q suppo… |
@@ -2136,9 +2136,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 | [Literally Me](https://t.me/literalmebot) | 17.7k | Send a photo — get stickers with your face in them Channel: @literal_ly Support: @literallyme_su… |
 
 <details>
-<summary>Show 39 more</summary>
+<summary>展开其余 39 个</summary>
 
-| Name | Monthly users | About |
+| 名称 | 月活人数 | 简介 |
 | --- | ---: | --- |
 | [BlackWerewolf](https://t.me/blackwerewolfbot) | 15.8k | The second @blackwwrobot See @BlackWolfAnnouncements for information and updates. For support: @… |
 | [AnonimeChatBot](https://t.me/anonimechatbot) | 15.6k | Join us today and chat with more than 200.000 users anonymously! |
@@ -2184,9 +2184,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 
 <a id="bot-official"></a>
 
-### Official Bots
+### 官方机器人
 
-| Name | Monthly users | About |
+| 名称 | 月活人数 | 简介 |
 | --- | ---: | --- |
 | [Spam Info Bot](https://t.me/SpamBot) | 35.4M | 官方处理 spam 事务的机器人 |
 | [BotFather](https://t.me/BotFather) | 7.7M | 是所有机器人的 god 了，Telegram 官方管理；可以用它创建机器人和管理机器人，你可以利用机器人 API,… |
@@ -2208,9 +2208,9 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 
 <a id="bot-other"></a>
 
-### Others
+### 其他
 
-| Name | Monthly users | About |
+| 名称 | 月活人数 | 简介 |
 | --- | ---: | --- |
 | [Manybot](https://t.me/Manybot) | 737.7k | Manybot lets you create your own bots. Send messages, create custom commands and menus. Press Se… |
 | [Access](https://t.me/access_app_bot) | — | Set up a custom access to your private group or channel. Built by independent devs as part of ht… |
@@ -2220,25 +2220,25 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 
 <a id="how-it-works"></a>
 
-## How this list works
+## 这份列表如何维护
 
-- Entries are compiled from the original `awesome-telegram` README, plus additional public channels, groups and bots curated with reference to [TGrpg/awesome-telegram](https://github.com/TGrpg/awesome-telegram).
-- Counts are read from public `t.me/<username>` preview pages on 2026-12-18: bots show **monthly users**, channels show **subscribers**, groups show **members**.
-- Dead, private, hijacked, adult, gambling and other low-quality entries were removed during curation.
-- These files are generated. Edit `data/entries.json` (or open an issue) instead of editing the README by hand.
+- 条目来自原 `awesome-telegram` 仓库 README，并参考 [TGrpg/awesome-telegram](https://github.com/TGrpg/awesome-telegram) 补充了更多公开的频道、群组与机器人。
+- 人数于 2026-12-18 读取自公开的 `t.me/<username>` 预览页：机器人显示 **月活人数**，频道显示 **订阅人数**，群组显示 **成员数**。
+- 整理过程中已剔除失效、私有、被抢注、成人、赌博及其他低质量条目。
+- 本文件由脚本生成。如需增删条目，请修改 `data/entries.json` 或提交 issue，不要直接手改 README。
 
 <a id="contributing"></a>
 
-## Contributing
+## 参与贡献
 
-- Want to add a channel, group or bot? Open an issue or a pull request with its `@username` or `t.me` link.
-- Found a dead, renamed or wrongly categorized entry? Open an issue and mention the current entry name.
-- Regenerate both READMEs locally with `python3 scripts/generate.py`.
+- 想收录新的频道、群组或机器人？提交 issue 或 PR，附上 `@username` 或 `t.me` 链接即可。
+- 发现失效、改名或分类错误的条目？提交 issue 并说明当前条目名称。
+- 在本地运行 `python3 scripts/generate.py` 可重新生成中英文两份 README。
 
 <a id="license"></a>
 
-## License
+## 许可协议
 
-[MIT](LICENSE). The list is compiled from public Telegram preview pages and provided as-is; counts are snapshots and may be out of date.
+[MIT](LICENSE)。列表整理自 Telegram 公开预览页，人数为抓取时的快照，可能随时间变化。
 
-<div align="center"><sub>If this list helped you, a ⭐ helps others find it.</sub></div>
+<div align="center"><sub>如果这份列表对你有帮助，欢迎点个 ⭐。</sub></div>

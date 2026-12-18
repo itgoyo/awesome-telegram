@@ -1,7 +1,7 @@
 # 新手教程
 
 > 本页整理了原 `awesome-telegram` 仓库 README 中的使用教程与参考资料，方便新用户快速上手。
-> 返回：[English README](../README.md) · [简体中文 README](../README.zh-CN.md)
+> 返回：[简体中文 README](../README.md) · [English README](../README.en.md)
 
 ## 电报切换中文语言
 
