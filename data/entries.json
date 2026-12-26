@@ -16619,5 +16619,16 @@
 "desc": "歌曲音乐搜索机器人，输入歌曲名或者歌手名，把 TG 变成音乐播放器！",
 "count": null,
 "online": null
-}
+},
+  {
+    "kind": "bot",
+    "cat": "bot-ai",
+    "uid": "nolimitaihubbot",
+    "username": "NoLimitAIHubBot",
+    "name": "No Limit AI",
+    "link": "https://t.me/NoLimitAIHubBot",
+    "desc": "免注册体验无审查大模型对话与高清生图，支持酒馆与 OpenAI 兼容 API（频道 @NoLimitAIHub / 交流群 @NoLimitAIClub）",
+    "count": null,
+    "online": null
+  }
 ]
