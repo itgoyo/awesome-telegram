@@ -1702,7 +1702,7 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 | [Telegram Explorer](https://t.me/ExploreTelegramBot) | — | 查找bot,频道,群,贴纸等 |
 | [Telegram Store Bot](https://t.me/storebot) | — | 机器人商店，索引了各种机器人，可以寻找自己感兴趣的 |
 | [TGCN-群组频道狐🦊(不是猫)](https://t.me/zh_groups_bot) | — | Telegram 中文群组频道搜索机器人 |
-| [秒搜](https://t.me/miao6bot) | — | 中文搜索机器人，发送关键词搜索公开群组、频道、视频与资源；网页版：https://miao6bot.cc/ |
+| [秒搜](https://t.me/miao6bot?start=seo) | — | 收录 3,200万+ 帖子、1,100万+ 视频、13.5万+ 频道群组、6.1万+ 18+。网页版 https://miao6bot.cc |
 
 </details>
 
