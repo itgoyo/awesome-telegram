@@ -15929,6 +15929,17 @@
 },
 {
 "kind": "bot",
+"cat": "bot-search",
+"uid": "miao6bot",
+"username": "miao6bot",
+"name": "秒搜",
+"link": "https://t.me/miao6bot",
+"desc": "中文搜索机器人，发送关键词搜索公开群组、频道、视频与资源；网页版：https://miao6bot.cc/",
+"count": null,
+"online": null
+},
+{
+"kind": "bot",
 "cat": "bot-channel",
 "uid": "thestats_bot",
 "username": "thestats_bot",

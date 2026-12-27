@@ -2,11 +2,11 @@
 
 # Awesome Telegram [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated list of 1505 public Telegram channels, groups and bots — organized by category, with subscriber, member and monthly-user counts for every entry.
+A curated list of 1506 public Telegram channels, groups and bots — organized by category, with subscriber, member and monthly-user counts for every entry.
 
 **[English](README.en.md)** · [简体中文](README.md)
 
-[![Entries](https://img.shields.io/badge/entries-1505-2AABEE?logo=telegram&logoColor=white)](#contents)
+[![Entries](https://img.shields.io/badge/entries-1506-2AABEE?logo=telegram&logoColor=white)](#contents)
 [![Updated](https://img.shields.io/badge/updated-2026-12-18-brightgreen)](#how-it-works)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
@@ -14,7 +14,7 @@ A curated list of 1505 public Telegram channels, groups and bots — organized b
 
 > Every name opens its Telegram page directly. Counts come from public `t.me` preview pages on 2026-12-18 and change over time: numbers up to 1,000 are shown exactly, larger ones are abbreviated (1.5k, 12.3k, 2.4M), and `—` means Telegram does not publish a count for that entry.
 
-**676** channels · **439** groups · **390** bots · updated 2026-12-18
+**676** channels · **439** groups · **391** bots · updated 2026-12-18
 
 <a id="contents"></a>
 
@@ -57,8 +57,8 @@ A curated list of 1505 public Telegram channels, groups and bots — organized b
   - [Deals & Freebies](#gr-deals) (7)
   - [Jobs & Remote Work](#gr-jobs) (4)
   - [Others](#gr-other) (6)
-- [Bots](#bot) (390)
-  - [Search](#bot-search) (23)
+- [Bots](#bot) (391)
+  - [Search](#bot-search) (24)
   - [Group Admin](#bot-admin) (67)
   - [Channel Tools](#bot-channel) (27)
   - [Giveaways](#bot-giveaway) (15)
@@ -1665,7 +1665,7 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 
 ## Bots
 
-*390 bots, sorted by monthly users inside each category.*
+*391 bots, sorted by monthly users inside each category.*
 
 <a id="bot-search"></a>
 
@@ -1695,13 +1695,14 @@ Hand-picked Telegram search bots and search groups. Links, descriptions and prom
 | [Telegram Channels Bot](https://t.me/tchannelsbot) | — | 索引了很多 Channel, 可以寻找自己感兴趣的 Channel |
 
 <details>
-<summary>Show 3 more</summary>
+<summary>Show 4 more</summary>
 
 | Name | Monthly users | About |
 | --- | ---: | --- |
 | [Telegram Explorer](https://t.me/ExploreTelegramBot) | — | 查找bot,频道,群,贴纸等 |
 | [Telegram Store Bot](https://t.me/storebot) | — | 机器人商店，索引了各种机器人，可以寻找自己感兴趣的 |
 | [TGCN-群组频道狐🦊(不是猫)](https://t.me/zh_groups_bot) | — | Telegram 中文群组频道搜索机器人 |
+| [秒搜](https://t.me/miao6bot) | — | 中文搜索机器人，发送关键词搜索公开群组、频道、视频与资源；网页版：https://miao6bot.cc/ |
 
 </details>
 

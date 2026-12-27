@@ -2,11 +2,11 @@
 
 # Awesome Telegram [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-精选 1505 个公开的 Telegram 频道、群组与机器人，按类别整理，并标注每个条目的订阅人数、群组成员数或机器人月活人数。
+精选 1506 个公开的 Telegram 频道、群组与机器人，按类别整理，并标注每个条目的订阅人数、群组成员数或机器人月活人数。
 
 **[简体中文](README.md)** · [English](README.en.md)
 
-[![Entries](https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-1505-2AABEE?logo=telegram&logoColor=white)](#contents)
+[![Entries](https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-1506-2AABEE?logo=telegram&logoColor=white)](#contents)
 [![Updated](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0%E4%BA%8E-2026-12-18-brightgreen)](#how-it-works)
 [![License](https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF-MIT-blue.svg)](LICENSE)
 
@@ -14,7 +14,7 @@
 
 > 点击名称即可直达对应的 Telegram 页面。人数来自 2026-12-18 抓取的 `t.me` 公开预览页，会随时间变化：不超过 1000 显示具体数字，超过 1000 使用缩写（1.5k、12.3k、2.4M），`—` 表示 Telegram 未公开该条目的人数。
 
-**676** 个频道 · **439** 个群组 · **390** 个机器人 · 数据更新于 2026-12-18
+**676** 个频道 · **439** 个群组 · **391** 个机器人 · 数据更新于 2026-12-18
 
 <a id="contents"></a>
 
@@ -57,8 +57,8 @@
   - [羊毛与优惠](#gr-deals) (7)
   - [求职与远程](#gr-jobs) (4)
   - [其他](#gr-other) (6)
-- [机器人](#bot) (390)
-  - [综合搜索](#bot-search) (23)
+- [机器人](#bot) (391)
+  - [综合搜索](#bot-search) (24)
   - [群组管理](#bot-admin) (67)
   - [频道运营](#bot-channel) (27)
   - [抽奖与活动](#bot-giveaway) (15)
@@ -1665,7 +1665,7 @@
 
 ## 机器人
 
-*共 390 个机器人，每个分类内按月活人数从高到低排列。*
+*共 391 个机器人，每个分类内按月活人数从高到低排列。*
 
 <a id="bot-search"></a>
 
@@ -1695,13 +1695,14 @@
 | [Telegram Channels Bot](https://t.me/tchannelsbot) | — | 索引了很多 Channel, 可以寻找自己感兴趣的 Channel |
 
 <details>
-<summary>展开其余 3 个</summary>
+<summary>展开其余 4 个</summary>
 
 | 名称 | 月活人数 | 简介 |
 | --- | ---: | --- |
 | [Telegram Explorer](https://t.me/ExploreTelegramBot) | — | 查找bot,频道,群,贴纸等 |
 | [Telegram Store Bot](https://t.me/storebot) | — | 机器人商店，索引了各种机器人，可以寻找自己感兴趣的 |
 | [TGCN-群组频道狐🦊(不是猫)](https://t.me/zh_groups_bot) | — | Telegram 中文群组频道搜索机器人 |
+| [秒搜](https://t.me/miao6bot) | — | 中文搜索机器人，发送关键词搜索公开群组、频道、视频与资源；网页版：https://miao6bot.cc/ |
 
 </details>
 
