@@ -15929,6 +15929,17 @@
 },
 {
 "kind": "bot",
+"cat": "bot-search",
+"uid": "miao6bot",
+"username": "miao6bot",
+"name": "秒搜",
+"link": "https://t.me/miao6bot?start=seo",
+"desc": "收录 3,200万+ 帖子、1,100万+ 视频、13.5万+ 频道群组、6.1万+ 18+。网页版 https://miao6bot.cc",
+"count": null,
+"online": null
+},
+{
+"kind": "bot",
 "cat": "bot-channel",
 "uid": "thestats_bot",
 "username": "thestats_bot",
